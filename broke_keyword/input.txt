@@ -1,0 +1,8 @@
+This_is_a_[Beiju]_text
+[[]][][]Happy_Birthday_to_Tsinghua_University
+[abc]def
+abc[def]
+[a][b][c]
+noBrackets
+[]
+a[b[c]d]e
